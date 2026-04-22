@@ -1,0 +1,20 @@
+{
+  "name": "beathub-api",
+  "version": "1.0.0",
+  "description": "Welcome to the backend of BeatHub. - Status: Initial Setup - Developer: Nimra Mittal",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NimraMittal/beathub-api.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/NimraMittal/beathub-api/issues"
+  },
+  "homepage": "https://github.com/NimraMittal/beathub-api#readme"
+}
